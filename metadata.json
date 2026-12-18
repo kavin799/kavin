@@ -1,0 +1,6 @@
+{
+  "name": "Apex Rush",
+  "description": "Arcade highway car racing game with nitro boosts, garage upgrades, and cloud leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

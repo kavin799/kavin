@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Apex Rush</string>
+    <string name="nav_race">Race</string>
+    <string name="nav_garage">Garage</string>
+    <string name="nav_ranks">Ranks</string>
+    <string name="action_race_now">START RACE</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RACE AGAIN</string>
+    <string name="action_exit_pit">PIT LANE</string>
+    <string name="action_unlock">UNLOCK</string>
+    <string name="action_equip">EQUIP</string>
+    <string name="action_equipped">EQUIPPED</string>
+    <string name="label_best_score">BEST SCORE</string>
+    <string name="label_total_coins">CREDITS</string>
+    <string name="label_races_run">RACES</string>
+    <string name="label_select_circuit">SELECT CIRCUIT</string>
+    <string name="label_steering_mode">STEERING CONTROL</string>
+    <string name="label_touch_steering">Touch Pads &amp; Drag</string>
+    <string name="label_tilt_steering">Tilt (Accelerometer)</string>
+    <string name="label_haptics">Haptic Feedback</string>
+    <string name="label_sound">Arcade Audio</string>
+    <string name="label_paused">RACE PAUSED</string>
+    <string name="label_game_over">FINISH / CRASH</string>
+    <string name="label_new_record">NEW TRACK RECORD!</string>
+    <string name="empty_ranks_title">No Races Logged Yet</string>
+    <string name="empty_ranks_body">Hit the highway to set your first lap record and climb the leaderboard.</string>
+    <string name="cd_hero_banner">Apex Rush nighttime highway racing banner</string>
+    <string name="cd_steer_left">Steer left</string>
+    <string name="cd_steer_right">Steer right</string>
+    <string name="cd_nitro_boost">Activate nitro boost</string>
+    <string name="cd_brake">Brake</string>
+    <string name="cd_pause_race">Pause race</string>
+</resources>
